@@ -23,7 +23,7 @@ This will render:
 
 #Adding Attributes
 
-**Width String:**
+**With String:**
 
     echo $xt->div('Hello World','id:hello,class:world');
 
